@@ -1,0 +1,1 @@
+import{API_URL}from"./config.js";export async function api(url,options={}){const r=await fetch(API_URL+url,{headers:{"Content-Type":"application/json"},...options});const d=await r.json();if(!r.ok)throw Error(d.hata||"İstek başarısız");return d}
