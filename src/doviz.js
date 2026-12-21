@@ -1,0 +1,1 @@
+export async function dovizGetir(){try{const r=await fetch("https://api.frankfurter.app/latest?from=TRY&to=EUR,USD");if(!r.ok)throw Error("Kur servisi yanıt vermedi");return(await r.json()).rates}catch(e){console.warn(e);return null}}
